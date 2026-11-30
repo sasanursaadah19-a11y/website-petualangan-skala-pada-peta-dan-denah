@@ -1,0 +1,16 @@
+{
+  "name": "petualangan-skala-v2",
+  "version": "2.1.0",
+  "description": "Petualangan Skala: Peta & Denah v2 - penilaian mathematical literacy dengan backend dan analisis Gemini",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js",
+    "test": "node --test",
+    "test:live": "node scripts/live-check.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
